@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-11-29T15:37:28.712Z",
+  "generated_at": "2026-11-29T16:53:13.677Z",
   "repository": "ManzanitaSpice/Interface-2",
   "latest": {
-    "stable": "1.3.5",
+    "stable": "1.3.6",
     "beta": ""
   },
   "releases": [
+    {
+      "tag": "v1.3.6",
+      "version": "1.3.6",
+      "title": "v1.3.6",
+      "notes": "# v1.3.6\r\n\r\nMejoras de contenido, rendimiento y estabilidad\r\n\r\n## Cambios\r\n\r\n- Contador global: registra instalaciones al arrancar y refresca el total al volver a la app y cada cinco minutos mientras está visible.\r\n- Catálogo: corrige paginación combinada entre proveedores, conserva el orden de búsqueda y mejora caché y respaldo ante fallos.\r\n- Descargas: refresca el inventario tras instalaciones y mejora revisión, estados de error y reintentos.\r\n- Editor: optimiza búsqueda, orden y selección de mods y archivos en listas grandes, y conserva la consola de la última sesión.\r\n- Archivos: mejora selección múltiple y el manejo seguro de enlaces simbólicos.\r\n- Servidores locales: permite forzar el cierre después de esperar el apagado ordenado y termina el árbol de procesos administrado.\r\n- Espacio acoplado: requiere Ctrl al arrastrar divisores y ajusta la navegación y la gestión de paneles.\r\n- Explorador: mejora búsqueda, paginación y caché de versiones con respaldo si falla el manifiesto.\r\n- Creador y catálogo global: mejora el selector de creación y la presentación de estados en pantallas compactas.\r\n- Mantenimiento: incorpora documentación de diagnóstico SunNeo y actualiza las guías de GitNexus.",
+      "pub_date": "2026-11-29T16:53:12Z",
+      "channel": "stable",
+      "release_url": "https://github.com/ManzanitaSpice/Interface-2/releases/tag/v1.3.6",
+      "draft": false,
+      "prerelease": false,
+      "assets_count": 4,
+      "updater_available": true,
+      "updater_asset_name": "INTERFACE_1.3.6_x64-setup.exe",
+      "updater_asset_kind": "nsis-exe",
+      "updater_asset_sha256": "a28874a7781b3f9cf8e3de0a09ed5b7519237c66af211b6febc66622ce3f12d4"
+    },
     {
       "tag": "v1.3.5",
       "version": "1.3.5",
