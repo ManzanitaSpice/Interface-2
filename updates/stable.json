@@ -1,16 +1,16 @@
 {
-  "version": "1.3.6",
-  "notes": "# v1.3.6\r\n\r\nMejoras de contenido, rendimiento y estabilidad\r\n\r\n## Cambios\r\n\r\n- Contador global: registra instalaciones al arrancar y refresca el total al volver a la app y cada cinco minutos mientras está visible.\r\n- Catálogo: corrige paginación combinada entre proveedores, conserva el orden de búsqueda y mejora caché y respaldo ante fallos.\r\n- Descargas: refresca el inventario tras instalaciones y mejora revisión, estados de error y reintentos.\r\n- Editor: optimiza búsqueda, orden y selección de mods y archivos en listas grandes, y conserva la consola de la última sesión.\r\n- Archivos: mejora selección múltiple y el manejo seguro de enlaces simbólicos.\r\n- Servidores locales: permite forzar el cierre después de esperar el apagado ordenado y termina el árbol de procesos administrado.\r\n- Espacio acoplado: requiere Ctrl al arrastrar divisores y ajusta la navegación y la gestión de paneles.\r\n- Explorador: mejora búsqueda, paginación y caché de versiones con respaldo si falla el manifiesto.\r\n- Creador y catálogo global: mejora el selector de creación y la presentación de estados en pantallas compactas.\r\n- Mantenimiento: incorpora documentación de diagnóstico SunNeo y actualiza las guías de GitNexus.",
-  "pub_date": "2026-11-29T16:53:12Z",
+  "version": "1.3.7",
+  "notes": "# v1.3.7\r\n\r\nEstabilidad, mejoras del launcher y temporada navideña\r\n\r\n## Cambios\r\n\r\n- Conserva los logs mientras Minecraft sigue activo y muestra la consola al salir del editor\r\n- Mejora el editor de instancias y los paneles acoplados en diseños compactos\r\n- Refuerza la reconexión de Discord Rich Presence\r\n- Añade el traje de Santa y nieve en Inicio del 30 de noviembre al 3 de enero, con regreso automático a la apariencia normal\r\n- Actualiza el icono de la manzana de la aplicación",
+  "pub_date": "2026-12-01T08:28:46Z",
   "platforms": {
     "windows-x86_64": {
       "content_type": "application/x-msdos-program",
       "kind": "nsis-exe",
-      "name": "INTERFACE_1.3.6_x64-setup.exe",
-      "sha256": "a28874a7781b3f9cf8e3de0a09ed5b7519237c66af211b6febc66622ce3f12d4",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNlR3OXFQSmhvTVdEWUUrQ2RBZm51N0RhQnJyUHVGdkRmNENKWGdVT3c5Ri90RmNYbWh4ekZFc21oQmVZcy9MdlYrRnA1alpqLzU5b05GUERNa1JXKzBUSksvWkowWGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxMTg0CWZpbGU6SU5URVJGQUNFXzEuMy42X3g2NC1zZXR1cC5leGUKUTVLVGNGTitBckFIODhwclZLK250MFVzZXVWR3pqZTVNRk1BS2ludWJhRjgyamlhaWhpZjYwYjdmb2pIQ2huUm93RnhFK0p3bElid0xVZ0dQNnc2RFE9PQo=",
-      "signature_name": "INTERFACE_1.3.6_x64-setup.exe.sig",
-      "url": "https://github.com/ManzanitaSpice/Interface-2/releases/download/v1.3.6/INTERFACE_1.3.6_x64-setup.exe"
+      "name": "INTERFACE_1.3.7_x64-setup.exe",
+      "sha256": "b40c9a90d0871013a909696b2d22bcea01ae3783eb58bafdc882f18f76f9508a",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNlR3OXFQSmhvTWVhdXhGdCtBNGhFRldPUCtaVTNTRWVIU05majFKRk9EVmpLSlJQWFVIRE9ad3krQWl4cENzb0tNQ0lTdVpyMWVmcnN0QTluVzlPUXlYR2xwVkxIUGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEzNzE3CWZpbGU6SU5URVJGQUNFXzEuMy43X3g2NC1zZXR1cC5leGUKRHIxRGpRYW5jT284b211cEF2SENseVNrQjRMOE0xQWt4NnRESEQ2bnhUdTMwa1FQdXp5eXkrOVJKNUlvbGo1YWRyTHd4UFMwNU03a21MdVZ0UGY3QVE9PQo=",
+      "signature_name": "INTERFACE_1.3.7_x64-setup.exe.sig",
+      "url": "https://github.com/ManzanitaSpice/Interface-2/releases/download/v1.3.7/INTERFACE_1.3.7_x64-setup.exe"
     }
   }
 }
